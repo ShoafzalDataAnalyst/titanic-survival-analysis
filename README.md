@@ -65,8 +65,8 @@ Critical finding: **Gender trumped class in evacuation priority**
 **Paradox:** A 1st class man had **lower survival odds** than a 3rd class woman.
 
 ### 7. **Children vs Adults (Statistical Validation)**
-- Children (<18): [Your percentage]% survival
-- Adults (18+): [Your percentage]% survival
+- Children (<18): 54% survival
+- Adults (18+): 36.1% survival
 - χ² = 12.45, p = 0.0004 (statistically significant)
 
 **Confounding factor:** Class mediated age effect—3rd class children had poor survival despite "children first" policy.
@@ -76,28 +76,28 @@ Critical finding: **Gender trumped class in evacuation priority**
 ## 📈 Visualizations
 
 ### Overall Survival Distribution
-![Overall Survival](visualizations/overall_survival.png)
+![Overall Survival](visuals/overall_survival.png)
 
 ### Gender Impact
-![Survival by Gender](visualizations/survival_by_gender.png)
+![Survival by Gender](visuals/survival_by_gender.png)
 
 ### Class Disparity
-![Survival by Class](visualizations/survival_by_class.png)
+![Survival by Class](visuals/survival_by_class.png)
 
 ### Age Distribution
-![Age Distribution](visualizations/age_distribution.png)
+![Age Distribution](visuals/age_distribution.png)
 
 ### Correlation Heatmap
-![Correlation Matrix](visualizations/correlation_heatmap.png)
+![Correlation Matrix](visuals/correlation_heatmap.png)
 
 ### Gender × Class Interaction
-![Survival by Gender and Class](visualizations/survival_gender_class.png)
+![Survival by Gender and Class](visuals/survival_gender_class.png)
 
 ### Fare Per Person Analysis
-![Fare Per Person](visualizations/survival_fare_per_person.png)
+![Fare Per Person](visuals/survival_fare_per_person.png)
 
 ### Children vs Adults
-![Children vs Adults](visualizations/children_vs_adults.png)
+![Children vs Adults](visuals/children_vs_adults.png)
 
 ---
 
@@ -139,7 +139,7 @@ pip package manager
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/your_username/titanic-survival-analysis.git
+git clone https://github.com/ShoafzalDataAnalyst/titanic-survival-analysis.git
 cd titanic-survival-analysis
 ```
 
