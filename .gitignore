@@ -1,3 +1,6 @@
+#folder
+anaconda_projects
+
 # Jupyter Notebook
 .ipynb_checkpoints/
 */.ipynb_checkpoints/*
@@ -22,5 +25,6 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Data (optional - if dataset is large)
-# data/raw/train.csv
+- # Data (optional - if dataset is large)
+- # data/raw/train.csv
+
