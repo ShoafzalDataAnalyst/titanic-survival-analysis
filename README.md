@@ -69,7 +69,7 @@ Critical finding: **Gender trumped class in evacuation priority**
 - Adults (18+): 36.1% survival
 - χ² = 12.45, p = 0.0004 (statistically significant)
 
-**Confounding factor:** Class mediated age effect—3rd class children had poor survival despite "children first" policy.
+**Confounding factor:** Class mediated age effect — 3rd class children had poor survival despite "children first" policy.
 
 ---
 
@@ -77,27 +77,35 @@ Critical finding: **Gender trumped class in evacuation priority**
 
 ### Overall Survival Distribution
 ![Overall Survival](visuals/overall_survival.png)
+*Figure 1: Only 38.4% of passengers survived the disaster*
 
 ### Gender Impact
 ![Survival by Gender](visuals/survival_by_gender.png)
+*Figure 2: Women had 74.2% survival rate vs 18.9% for men (4:1 ratio)*
 
 ### Class Disparity
 ![Survival by Class](visuals/survival_by_class.png)
+*Figure 3: Clear socioeconomic gradient - 1st class (63%) vs 3rd class (24%)*
 
 ### Age Distribution
 ![Age Distribution](visuals/age_distribution.png)
+*Figure 4: Age comparison between survivors and non-survivors*
 
 ### Correlation Heatmap
 ![Correlation Matrix](visuals/correlation_heatmap.png)
+*Figure 5: Pclass (-0.34) and Fare (+0.26) are strongest predictors*
 
 ### Gender × Class Interaction
 ![Survival by Gender and Class](visuals/survival_gender_class.png)
+*Figure 6: Gender trumped class - 3rd class women (50%) > 1st class men (37%)*
 
 ### Fare Per Person Analysis
 ![Fare Per Person](visuals/survival_fare_per_person.png)
+*Figure 7: Linear wealth gradient - Very High ($100+) had 81.8% survival*
 
 ### Children vs Adults
-![Children vs Adults](visuals/children_vs_adults.png)
+![Children vs Adults](visuals/childeren_vs_adults.png)
+*Figure 8: Statistical validation of age effect (χ² = 12.45, p = 0.0004)*
 
 ---
 
@@ -150,7 +158,7 @@ pip install -r requirements.txt
 
 3. **Run the Jupyter Notebook**
 ```bash
-jupyter notebook notebooks/titanic_analysis.ipynb
+jupyter notebook Notebook/Titanic_analysis.ipynb
 ```
 
 ---
@@ -196,7 +204,7 @@ Deeper analysis: "3rd class children had terrible survival; 1st class children h
 → Class mediated the age effect!
 
 ### **4. Context Matters**
-This wasn't random—it reflected 1912 social hierarchies (gender norms, class privilege, maritime law).
+This wasn't random — it reflected 1912 social hierarchies (gender norms, class privilege, maritime law).
 
 ### **5. Data Tells Stories**
 Structure findings as a narrative: overall tragedy → gender privilege → class privilege → their intersection.
@@ -207,16 +215,18 @@ Structure findings as a narrative: overall tragedy → gender privilege → clas
 
 ```
 titanic-survival-analysis/
-├── README.md                          # Project documentation
+├── README.md                        # Project documentation
 ├── data/
-│   ├── raw/train.csv                  # Original Kaggle data
-│   └── cleaned/titanic_cleaned.csv    # Preprocessed data
-├── notebooks/
-│   └── titanic_analysis.ipynb         # Main analysis notebook
-├── visualizations/                    # All generated plots
-├── requirements.txt                   # Python dependencies
-└── .gitignore                         # Git ignore rules
+│   ├── raw/train.csv                # Original Kaggle data
+│   └── cleaned/titanic_cleaned.csv  # Preprocessed data
+├── Notebook/
+│   └── Titanic_analysis.ipynb       # Main analysis notebook
+├── visuals/                         # All generated plots
+├── requirements.txt                 # Python dependencies
+└── .gitignore
 ```
+
+---
 
 ## 📜 Requirements
 
@@ -231,32 +241,19 @@ jupyter>=1.0.0
 
 ---
 
-## 🤝 Contributing
-
-This is a personal portfolio project, but suggestions and feedback are welcome! Feel free to open an issue if you have ideas for improvement.
-
----
-
-## 📄 Usage
-
-This is a personal portfolio project for educational purposes. Feel free to reference or learn from the code, but please provide attribution if you use it.
-
----
-
 ## 🤝 Acknowledgments
 
 - **Kaggle** for providing the Titanic dataset
 - **Pandas Documentation** for comprehensive guides
-- **Titanic Historical Society** for historical context
 - **Data Science Community** for best practices and inspiration
 
 ---
 
 ## 📧 Contact
 
-**Shoafzal**  
+**Shoafzal Shomuhidov**
 - GitHub: [@ShoafzalDataAnalyst](https://github.com/ShoafzalDataAnalyst)
-- LinkedIn: https://www.linkedin.com/in/shoafzal-shomuhidov-15b647389/
+- LinkedIn: [shoafzal-shomuhidov](https://www.linkedin.com/in/shoafzal-shomuhidov-15b647389/)
 - Email: shomuhidov.shoafzal@gmail.com
 
 ---
@@ -267,4 +264,4 @@ If you found this analysis helpful, please consider giving it a star! ⭐
 
 ---
 
-**Last Updated:** January 2026
+**Last Updated:** April 2026
